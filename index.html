@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Color Palette Generator</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <header>
+
+    <div class="header-container">
+
+      <div class="header" id="header">
+        <h2>My Color Palette</h2>
+      </div>
+
+      <div class="navBar-container" id="navBar-container">
+        <nav id="navBar" class="navBar">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#palette">Generate Palette</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="menu-icon" id="menu-icon">
+        <i class="fas fa-bars"></i>
+
+    </div>
+
+  </header>
+
+  <section id="home" class="home">
+
+    <div class="home-container">
+      <h1>Welcome to the Color Palette Generator</h1>
+      <p>Create stunning color palettes with ease!</p>
+      <a href="#palette" class="get-started-btn">Get Started</a>
+    </div>
+    
+  </section>
+
+  <section class="about" id="about">
+
+    <div class="about-container">
+
+      <h2>About This Project</h2>
+      <p>This Color Palette Generator allows you to create beautiful color schemes for your design projects. Click the "Generate Palette" button to get a new set of colors, and click on any color to copy its HEX code to your clipboard.</p>
+      <p>Whether you're a designer, developer, or just someone who loves colors, this tool is perfect for you!</p>
+
+      <div class="project-details">
+        <div class="details-grid">
+            <div>
+              <h3>Project Details</h3>
+              <ul>
+                <li>Built with HTML, CSS, and JavaScript</li>
+                <li>Responsive design for all devices</li>
+                <li>Easy to use interface</li>
+                <li>Copy HEX codes with a single click</li>
+              </ul>
+            </div>
+            <div>
+              <h3>Features</h3>
+              <ul>
+                <li>Generate random color palettes</li>
+                <li>Copy color codes to clipboard</li>
+                <li>Responsive and modern design</li>
+                <li>Font Awesome icons for better UX</li>
+              </ul>
+            </div>
+        </div>
+      
+        <div class="details-grid">
+          <div>
+            <h3>Usage Instructions</h3>
+            <ul>
+              <li>Click the "Generate Palette" button to create a new color palette.</li>
+              <li>Click on any color box to copy its HEX code to your clipboard.</li>
+              <li>Use the copied HEX codes in your design projects.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Technologies Used</h3>
+            <ul>
+              <li>HTML5 for structure</li>
+              <li>CSS3 for styling</li>
+              <li>JavaScript for functionality</li>
+              <li>Font Awesome for icons</li>
+            </ul>
+          </div>
+        </div>
+        
+      </div>
+
+      <div class="author-info">
+        <h3>About the Author</h3>
+        <p>Created by Janlee Estoy, a passionate web developer and designer. Connect with me on <a href="https://www.linkedin.com/in/janlee-estoy-2852382a5/" target="_blank">LinkedIn</a> or check out my projects on <a href="https://github.com/janlee580" target="_blank">GitHub</a>.</p>
+
+      </div>
+      
+    </div>
+
+  </section>
+
+  <main id="palette" class="palette">
+    <div class="container">
+      <h1>Color Palette Generator</h1>
+      
+      <button id="generate-btn">
+        <i class="fas fa-sync-alt"></i>
+        Generate Palette
+      </button>
+
+      <div class="palette-container" id="palette-container">
+
+        <div class="color-box">
+          <div class="color" style="background-color: #e1f5fe;"></div>
+          <div class="color-info">
+            <span class="hex-value">#E1F5FE</span>
+            <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+          </div>
+        </div>
+
+        <div class="color-box">
+          <div class="color" style="background-color: #b3e5fc;"></div>
+          <div class="color-info">
+            <span class="hex-value">#B3E5FC</span>
+            <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+          </div>
+        </div>
+
+        <div class="color-box">
+          <div class="color" style="background-color: #1f99d1;"></div>
+          <div class="color-info">
+            <span class="hex-value">#1F99D1</span>
+            <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+          </div>
+        </div>
+
+        <div class="color-box">
+          <div class="color" style="background-color: #1cbb47;"></div>
+          <div class="color-info">
+            <span class="hex-value">#1CBB47</span>
+            <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+          </div>
+        </div>
+      
+      
+        <div class="color-box">
+          <div class="color" style="background-color: #9d0e75;"></div>
+          <div class="color-info">
+            <span class="hex-value">#9D0E75</span>
+            <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div>
+
+    </div>
+  </main>
+  
+  <footer>
+    <div class="footer-container">
+      
+      <h2>Color Palette Generator</h2>
+
+      <div class="footer-info">
+        
+        <div class="contact" id="contact">
+          <h3>Contact Me</h3>
+          <p>If you have any questions or feedback, feel free to reach out!</p>
+          <p>Email: <a href="mailto:janleeestoy813@gmail.com">janleeestoy813@gmail.com</a></p>
+          <p>LinkedIn: <a href="https://www.linkedin.com/in/janlee-estoy-2852382a5/" target="_blank">Janlee Estoy</a></p>
+          <p>GitHub: <a href="https://github.com/janlee580" target="_blank">janlee580</a></p>
+        </div>
+        
+        <div class="navbar">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#palette">Generate Palette</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+    </div>
+    
+
+    <p class="footer-bottom">&copy; 2024 Color Palette Generator. All rights reserved.</p>
+    <p>Created by Janlee Estoy</p>
+
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
